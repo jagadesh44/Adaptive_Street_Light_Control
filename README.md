@@ -116,7 +116,7 @@ The following project modules were implemented and tested:
 
 ## 11. Project Image
 
-![Project Hardware](Project_images/IMG_20261123_163124.jpg)
+![Project Hardware](Project_images/hardware_connection.jpg)
 
 ## 12. Advantages
 
