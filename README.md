@@ -90,7 +90,7 @@ Adaptive_street_light_control/
 │   └── types.h
 │
 ├── Project_images/
-│   └── IMG_20261123_163124.jpg
+│   └── hardware_image.jpg
 │
 ├── source_code/
 │   ├── delay.c
